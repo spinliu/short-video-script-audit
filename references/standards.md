@@ -1,4 +1,4 @@
-# 短视频内容脚本审核标准｜v2.2
+# 短视频内容脚本审核标准｜v2.3
 
 基准来源：飞书文档《内容要素标准 V1.0（兴趣-情绪-认知-行动）》  
 基准链接：`https://zvrtjlmg40.feishu.cn/wiki/NAqzw8Z7ziZ5egk2Aescdml3njh`  

@@ -1,5 +1,27 @@
 # 短视频内容脚本审核标准变更记录
 
+## v2.3 - 2026-04-30
+
+- 触发来源：用户要求将 GitHub 项目 `short-video-script-audit` 的 `release/v2.2` 分支 merge 回主版本，并将版本从 v2.2 升级到 v2.3，同时更新 README 与飞书文档《SH内容脚本审核标准》。
+- 用户确认：用户原话：“确认，继续 merge 并升级到 v2.3”。
+- 变更摘要：
+  - 将 `release/v2.2` 中的审核标准细则优化和模板结构优化合并回 `main`。
+  - 新增并主版本化【试用待审】爆款成交前置模块：内容类型判断、成交第一因、信任场强度、产品信息点功能、非广告感、主驱动力保护。
+  - 强化真实成交变量优先级：信任/人设/原生关系/真实性/非广告感、场景与情绪、兴趣和认知钩子、商品证据与优惠机制、自然清晰即时行动指令。
+  - 强化四层决策链诊断：兴趣是否留人、情绪是否峰值、认知是否低负担、行动是否自然涌现、链路是否最短有效。
+  - 细化内容类型：明星/达人生活流、标准信息流口播、直播高表现力高转化率切片、剧情演绎、实验测评、专家科普访谈、用户见证等。
+  - 补充语言与合规要求，明确女性用户表达、极致原生种草、女性私护禁忌/慎用表达、保健品/美妆/健康类合规边界。
+  - 更新 `README.md`、`SKILL.md`、`references/standards.md`、`templates/audit-report.md` 与版本记录。
+- 飞书同步文档：`https://zvrtjlmg40.feishu.cn/docx/Uy3Adh1QnoDG1Zx2XC2ckci3nzf`
+- 对评分影响：主 12 要素评分逻辑保持不变；新增爆款成交前置模块作为试用判断，不并入主评分，每次审稿最多启用 3 项，并要求用 GMV、转化、点击、完播、评论等结果验证。
+- 相关文件：
+  - `~/.hermes/skills/marketing/short-video-script-audit/SKILL.md`
+  - `~/.hermes/skills/marketing/short-video-script-audit/references/standards.md`
+  - `~/.hermes/skills/marketing/short-video-script-audit/templates/audit-report.md`
+  - `~/.hermes/skills/marketing/short-video-script-audit/references/change_log.md`
+  - `README.md`
+  - 飞书文档《SH内容脚本审核标准》
+
 ## v2.2 - 2026-04-27
 
 - 触发来源：用户要求删除“五、旧标准观察项（备注待定，不计入主评分）”。

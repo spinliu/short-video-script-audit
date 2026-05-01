@@ -17,7 +17,7 @@ description: 短视频内容脚本审核标准与工作流。用于根据「12�
 
 ## 当前标准版本
 
-- 标准版本：v2.2
+- 标准版本：v2.3
 - 新基准来源：飞书文档《内容要素标准 V1.0（兴趣-情绪-认知-行动）》  
   `https://zvrtjlmg40.feishu.cn/wiki/NAqzw8Z7ziZ5egk2Aescdml3njh`
 - 本地标准：`references/standards.md`
